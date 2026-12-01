@@ -6,13 +6,13 @@
 
 <p align="center">
   <strong>Data Analyst • Analytics Engineer</strong><br />
-  Rio de Janeiro, Brasil · <a href="mailto:joao.oliveira.analyst@gmail.com">joao.oliveira.analyst@gmail.com</a>
+  Rio de Janeiro, Brasil · <a href="mailto:jvictoroliveiradr@gmail.com">jvictoroliveiradr@gmail.com</a>
 </p>
 
 <p align="center">
   <a href="https://jvoliveirafinancasdados.github.io"><img src="https://img.shields.io/badge/Portf%C3%B3lio-jvoliveirafinancasdados.github.io-2563eb?style=for-the-badge&logo=github&logoColor=white" alt="Portfolio" /></a>
   <a href="https://www.linkedin.com/in/joaovictoroliveiraba/"><img src="https://img.shields.io/badge/LinkedIn-joaovictoroliveiraba-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="mailto:joao.oliveira.analyst@gmail.com"><img src="https://img.shields.io/badge/E--mail-joao.oliveira.analyst@gmail.com-c08497?style=for-the-badge&logo=gmail&logoColor=white" alt="E-mail" /></a>
+  <a href="mailto:jvictoroliveiradr@gmail.com"><img src="https://img.shields.io/badge/E--mail-jvictoroliveiradr@gmail.com-c08497?style=for-the-badge&logo=gmail&logoColor=white" alt="E-mail" /></a>
 </p>
 
 ---
@@ -76,7 +76,7 @@ Estudo contínuo: ANSI SQL, Python/pandas e ETL.
 
 - **Portfólio** — [jvoliveirafinancasdados.github.io](https://jvoliveirafinancasdados.github.io)
 - **LinkedIn** — [linkedin.com/in/joaovictoroliveiraba](https://www.linkedin.com/in/joaovictoroliveiraba/)
-- **E-mail** — joao.oliveira.analyst@gmail.com
+- **E-mail** — jvictoroliveiradr@gmail.com
 
 ---
 
