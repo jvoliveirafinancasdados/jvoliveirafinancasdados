@@ -5,8 +5,8 @@
 <h1 align="center">João Victor Oliveira</h1>
 
 <p align="center">
-  <strong>Data Analyst • Analytics Engineer</strong><br />
-  Rio de Janeiro, Brasil · <a href="mailto:jvictoroliveiradr@gmail.com">jvictoroliveiradr@gmail.com</a>
+  <strong>Analista de Dados e Negócios • Analytics Engineer</strong><br />
+  Rio de Janeiro, Brasil · (21) 98168-5660 · <a href="mailto:jvictoroliveiradr@gmail.com">jvictoroliveiradr@gmail.com</a>
 </p>
 
 <p align="center">
@@ -28,8 +28,8 @@ Transformo perguntas de negócio em decisões — da modelagem dos dados às mé
 | **Analytics Engineering** | Centralização de dados analíticos com BigQuery, dbt e Airflow — modelagem dimensional e uma única fonte de verdade |
 | **BI** | Dashboards executivos e KPIs operacionais por país em Power BI e Looker, com regras de negócio documentadas |
 | **People Analytics** | Análise de coortes e segmentação para entender turnover e desligamentos |
-| **Privacidade e governança** | Mapeamento de dados pessoais, gestão de risco de privacidade e conformidade com a LGPD |
-| **Experimentação** | Testes A/B para validar mudanças em produto e operação antes de escalar |
+| **Privacidade e LGPD** | Mapeamento de dados pessoais, gestão de risco de privacidade e conformidade com a LGPD |
+| **Automação** | Google Apps Script em produção, Power Automate, Dataverse e Microsoft Copilot para automatizar rotinas e alertas |
 
 ## Experiência
 
@@ -54,7 +54,7 @@ Também: [ai-job-search](https://github.com/jvoliveirafinancasdados/ai-job-searc
 
 ## Ferramentas
 
-SQL · Python · Power BI · BigQuery · dbt · Airflow · Looker · Streamlit · Git · Excel
+SQL · Python · pandas · Power BI · BigQuery · dbt · Airflow · Looker · Streamlit · Excel avançado
 
 Estudo contínuo: ANSI SQL, Python/pandas e ETL.
 
@@ -77,6 +77,7 @@ Estudo contínuo: ANSI SQL, Python/pandas e ETL.
 - **Portfólio** — [jvoliveirafinancasdados.github.io](https://jvoliveirafinancasdados.github.io)
 - **LinkedIn** — [linkedin.com/in/joaovictoroliveiraba](https://www.linkedin.com/in/joaovictoroliveiraba/)
 - **E-mail** — jvictoroliveiradr@gmail.com
+- **Telefone** — (21) 98168-5660
 
 ---
 
