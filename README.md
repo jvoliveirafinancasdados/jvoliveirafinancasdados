@@ -1,8 +1,4 @@
-<p align="center">
-  <img src="https://github.com/jvoliveirafinancasdados.png" width="120" alt="João Victor Oliveira" />
-</p>
-
-<h1 align="center">João Victor Oliveira</h1>
+<p align="center"><img src="./assets/orbital-editorial-header.svg" alt="João Victor Oliveira — Curiosity meets precision" width="900" /></p>
 
 <p align="center">
   <strong>Analista de Dados e Negócios • Analytics Engineer</strong><br />
@@ -10,18 +6,26 @@
 </p>
 
 <p align="center">
-  <a href="https://jvoliveirafinancasdados.github.io"><img src="https://img.shields.io/badge/Portf%C3%B3lio-jvoliveirafinancasdados.github.io-2563eb?style=for-the-badge&logo=github&logoColor=white" alt="Portfolio" /></a>
-  <a href="https://www.linkedin.com/in/joaovictoroliveiraba/"><img src="https://img.shields.io/badge/LinkedIn-joaovictoroliveiraba-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="mailto:jvictoroliveiradr@gmail.com"><img src="https://img.shields.io/badge/E--mail-jvictoroliveiradr@gmail.com-c08497?style=for-the-badge&logo=gmail&logoColor=white" alt="E-mail" /></a>
+  <a href="https://jvoliveirafinancasdados.github.io"><img src="https://img.shields.io/badge/Portf%C3%B3lio-jvoliveirafinancasdados.github.io-123C32?style=for-the-badge&logo=github&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://www.linkedin.com/in/joaovictoroliveiraba/"><img src="https://img.shields.io/badge/LinkedIn-joaovictoroliveiraba-123C32?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:jvictoroliveiradr@gmail.com"><img src="https://img.shields.io/badge/E--mail-jvictoroliveiradr@gmail.com-123C32?style=for-the-badge&logo=gmail&logoColor=white" alt="E-mail" /></a>
 </p>
 
 ---
 
-Transformo perguntas de negócio em decisões — da modelagem dos dados às métricas que orientam a operação. Minha trajetória passa por consultoria e operações LATAM: definição de requisitos, modelagem dimensional, pipelines de ELT, dashboards executivos e documentação auditável.
+## 01 / Contexto & precisão
+
+Minha formação em Direito e Relações Internacionais influencia como trabalho com dados: entender regras, investigar divergências e interpretar indicadores antes de recomendar decisões. Atuo em consultoria e operações LATAM, da modelagem dimensional e pipelines ELT aos dashboards executivos e à documentação auditável.
+
+| Experiência | Escala operacional | Qualidade de dados |
+|:---:|:---:|:---:|
+| **3+ anos** | **~600 unidades LATAM** | **5 bases bancárias conciliadas** |
+
+Na dss⁺, redesenhei um indicador de incidentes críticos: registros sem observação passaram de aproximadamente 90% para menos de 30%.
 
 > As métricas do [portfólio](https://jvoliveirafinancasdados.github.io) são resultados que reporto a partir da minha experiência, sem auditoria independente.
 
-## Frentes de atuação
+## 02 / Frentes de atuação
 
 | Frente | O que faço |
 |---|---|
@@ -31,7 +35,7 @@ Transformo perguntas de negócio em decisões — da modelagem dos dados às mé
 | **Privacidade e LGPD** | Mapeamento de dados pessoais, gestão de risco de privacidade e conformidade com a LGPD |
 | **Automação** | Google Apps Script em produção, Power Automate, Dataverse e Microsoft Copilot para automatizar rotinas e alertas |
 
-## Experiência
+## 03 / Trajetória
 
 **dss⁺ — Analista de Dados e Negócios (2025–2026)**
 Integração de dados, produtos analíticos e indicadores operacionais LATAM. `BigQuery` · `dbt` · `Power BI` · `Airflow`
@@ -39,7 +43,7 @@ Integração de dados, produtos analíticos e indicadores operacionais LATAM. `B
 **Deloitte — Assistente (2023–2025)**
 Dados regulatórios, documentação auditável e comunicação com stakeholders em projetos de dados e compliance.
 
-## Projetos
+## 04 / Laboratório de projetos
 
 | Projeto | O que é |
 |---|---|
@@ -52,13 +56,13 @@ Dados regulatórios, documentação auditável e comunicação com stakeholders 
 
 Também: [ai-job-search](https://github.com/jvoliveirafinancasdados/ai-job-search), fork do framework de candidatura com IA sobre Claude Code.
 
-## Ferramentas
+## 05 / Stack tecnológica
 
 SQL · Python · pandas · Power BI · BigQuery · dbt · Airflow · Looker · Streamlit · Excel avançado
 
 Estudo contínuo: ANSI SQL, Python/pandas e ETL.
 
-## Certificações
+## 06 / Aprendizado contínuo
 
 - **DataCamp** — Data Analyst Associate (2025–2027)
 - **Anthropic** — Claude Code 101 (2026)
@@ -67,12 +71,12 @@ Estudo contínuo: ANSI SQL, Python/pandas e ETL.
 - **Kaggle** — Python (2025)
 - **365 Data Science** — Statistics for Data Science and Business Analysis (2024)
 
-## Formação
+## 07 / Formação interdisciplinar
 
 - **MBA em Business Intelligence**
 - **Direito e Relações Internacionais**
 
-## Contato
+## 08 / Conexões
 
 - **Portfólio** — [jvoliveirafinancasdados.github.io](https://jvoliveirafinancasdados.github.io)
 - **LinkedIn** — [linkedin.com/in/joaovictoroliveiraba](https://www.linkedin.com/in/joaovictoroliveiraba/)
