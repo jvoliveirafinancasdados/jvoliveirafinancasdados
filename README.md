@@ -13,19 +13,19 @@
 
 ---
 
-## 01 / Contexto & precisão
+## Contexto & precisão
 
 Minha formação em Direito e Relações Internacionais influencia como trabalho com dados: entender regras, investigar divergências e interpretar indicadores antes de recomendar decisões. Atuo em consultoria e operações LATAM, da modelagem dimensional e pipelines ELT aos dashboards executivos e à documentação auditável.
 
-| Experiência | Escala operacional | Qualidade de dados |
-|:---:|:---:|:---:|
-| **3+ anos** | **~600 unidades LATAM** | **5 bases bancárias conciliadas** |
+<p align="center"><img src="./assets/orbital-impact.svg" width="900" alt="3+ anos de experiência, cerca de 600 unidades LATAM, cinco bases bancárias conciliadas; registros sem observação de cerca de 90% para menos de 30%" /></p>
 
 Na dss⁺, redesenhei um indicador de incidentes críticos: registros sem observação passaram de aproximadamente 90% para menos de 30%.
 
 > As métricas do [portfólio](https://jvoliveirafinancasdados.github.io) são resultados que reporto a partir da minha experiência, sem auditoria independente.
 
-## 02 / Frentes de atuação
+<p align="center"><img src="./assets/orbital-stack.svg" width="900" alt="Arquitetura analítica: ingestão, modelagem, análise e decisão" /></p>
+
+## Frentes de atuação
 
 | Frente | O que faço |
 |---|---|
@@ -35,15 +35,19 @@ Na dss⁺, redesenhei um indicador de incidentes críticos: registros sem observ
 | **Privacidade e LGPD** | Mapeamento de dados pessoais, gestão de risco de privacidade e conformidade com a LGPD |
 | **Automação** | Google Apps Script em produção, Power Automate, Dataverse e Microsoft Copilot para automatizar rotinas e alertas |
 
-## 03 / Trajetória
+<p align="center"><img src="./assets/orbital-trajectory.svg" width="900" alt="Deloitte 2023–2025; dss+ 2025–2026" /></p>
+
+## Experiência profissional
 
 **dss⁺ — Analista de Dados e Negócios (2025–2026)**
-Integração de dados, produtos analíticos e indicadores operacionais LATAM. `BigQuery` · `dbt` · `Power BI` · `Airflow`
+Integração de dados, produtos analíticos e indicadores operacionais para cerca de 600 unidades LATAM. Redesenho de indicador de incidentes críticos, ampliando a disponibilidade de informações para discussão das causas nas reuniões de gestão. `BigQuery` · `dbt` · `Power BI` · `Airflow`
 
 **Deloitte — Assistente (2023–2025)**
-Dados regulatórios, documentação auditável e comunicação com stakeholders em projetos de dados e compliance.
+Conciliação de cinco bases bancárias, padronização de identificadores de contratos e datas de referência com SQL, integrando informações de inadimplência, provisão e risco. Dados regulatórios, documentação auditável e comunicação com stakeholders em projetos de dados e compliance.
 
-## 04 / Laboratório de projetos
+<p align="center"><img src="./assets/orbital-lab.svg" width="900" alt="Laboratório de BI, agentes de IA, NLP e automação" /></p>
+
+## Projetos selecionados
 
 | Projeto | O que é |
 |---|---|
@@ -56,13 +60,17 @@ Dados regulatórios, documentação auditável e comunicação com stakeholders 
 
 Também: [ai-job-search](https://github.com/jvoliveirafinancasdados/ai-job-search), fork do framework de candidatura com IA sobre Claude Code.
 
-## 05 / Stack tecnológica
+## Stack tecnológica
 
-SQL · Python · pandas · Power BI · BigQuery · dbt · Airflow · Looker · Streamlit · Excel avançado
+**Dados e engenharia:** `SQL` · `Python` · `pandas` · `BigQuery` · `dbt` · `Airflow`
+
+**BI e visualização:** `Power BI` · `DAX` · `Looker` · `Streamlit` · `Excel avançado`
+
+**Automação:** `Google Apps Script` · `Power Automate` · `Dataverse` · `Microsoft Copilot`
 
 Estudo contínuo: ANSI SQL, Python/pandas e ETL.
 
-## 06 / Aprendizado contínuo
+## Certificações e aprendizado contínuo
 
 - **DataCamp** — Data Analyst Associate (2025–2027)
 - **Anthropic** — Claude Code 101 (2026)
@@ -71,12 +79,14 @@ Estudo contínuo: ANSI SQL, Python/pandas e ETL.
 - **Kaggle** — Python (2025)
 - **365 Data Science** — Statistics for Data Science and Business Analysis (2024)
 
-## 07 / Formação interdisciplinar
+## Formação interdisciplinar
 
 - **MBA em Business Intelligence**
 - **Direito e Relações Internacionais**
 
-## 08 / Conexões
+<p align="center"><img src="./assets/orbital-footer.svg" width="900" alt="Dados com contexto. Decisões com propósito." /></p>
+
+## Conexões
 
 - **Portfólio** — [jvoliveirafinancasdados.github.io](https://jvoliveirafinancasdados.github.io)
 - **LinkedIn** — [linkedin.com/in/joaovictoroliveiraba](https://www.linkedin.com/in/joaovictoroliveiraba/)
