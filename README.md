@@ -1,15 +1,49 @@
-<p align="center"><img src="./assets/orbital-editorial-header.svg" alt="João Victor Oliveira — Curiosity meets precision" width="900" /></p>
+<p align="center"><img src="./assets/orbital-editorial-header.svg" width="900" alt="João Victor Oliveira — Curiosity meets precision" /></p>
+
+<p align="center"><a href="https://jvoliveirafinancasdados.github.io"><img src="https://img.shields.io/badge/PORTFÓLIO-123C32?style=for-the-badge&amp;logo=github&amp;logoColor=F0CA76" alt="Portfólio" /></a> <a href="https://www.linkedin.com/in/joaovictoroliveiraba/"><img src="https://img.shields.io/badge/LINKEDIN-123C32?style=for-the-badge&amp;logoColor=F0CA76" alt="LinkedIn" /></a> <a href="mailto:jvictoroliveiradr@gmail.com"><img src="https://img.shields.io/badge/EMAIL-123C32?style=for-the-badge&amp;logo=gmail&amp;logoColor=F0CA76" alt="E-mail" /></a></p>
+
+<p align="center"><img src="./assets/editorial-intro.svg" width="900" alt="Analista de Dados e Negócios e Analytics Engineer. Direito e Relações Internacionais, consultoria, operações LATAM, modelagem ELT e BI." /></p>
+
+<p align="center"><img src="./assets/orbital-impact.svg" width="900" alt="3+ anos em dados, cerca de 600 unidades LATAM, cinco bases bancárias conciliadas; registros sem observação de cerca de 90% para menos de 30%" /></p>
+
+<p align="center"><img src="./assets/editorial-expertise.svg" width="900" alt="Analytics Engineering, Business Intelligence, People Analytics, privacidade e LGPD, automação e qualidade de dados." /></p>
+
+<p align="center"><img src="./assets/orbital-stack.svg" width="900" alt="Fluxo analítico: ingestão, modelagem, análise e decisão" /></p>
+
+<p align="center"><img src="./assets/editorial-career.svg" width="900" alt="dss+ Analista de Dados e Negócios 2025–2026; Deloitte Assistente 2023–2025, conciliação de cinco bases bancárias e dados regulatórios." /></p>
+
+<p align="center"><img src="./assets/orbital-lab.svg" width="900" alt="Laboratório de projetos: BI, agentes de IA, NLP e automação" /></p>
 
 <p align="center">
-  <strong>Analista de Dados e Negócios • Analytics Engineer</strong><br />
-  Rio de Janeiro, Brasil · (21) 98168-5660 · <a href="mailto:jvictoroliveiradr@gmail.com">jvictoroliveiradr@gmail.com</a>
+<a href="https://github.com/jvoliveirafinancasdados/powerbi-activity-dashboard"><img src="./assets/project-bi.svg" width="49%" alt="Dashboard comercial Power BI: star schema, DAX e governança" /></a>
+<a href="https://github.com/jvoliveirafinancasdados/Openmaus---vagas"><img src="./assets/project-agents.svg" width="49%" alt="Oito agentes de IA para busca de emprego sobre OpenMausBot" /></a>
 </p>
 
 <p align="center">
-  <a href="https://jvoliveirafinancasdados.github.io"><img src="https://img.shields.io/badge/Portf%C3%B3lio-jvoliveirafinancasdados.github.io-123C32?style=for-the-badge&logo=github&logoColor=white" alt="Portfolio" /></a>
-  <a href="https://www.linkedin.com/in/joaovictoroliveiraba/"><img src="https://img.shields.io/badge/LinkedIn-joaovictoroliveiraba-123C32?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="mailto:jvictoroliveiradr@gmail.com"><img src="https://img.shields.io/badge/E--mail-jvictoroliveiradr@gmail.com-123C32?style=for-the-badge&logo=gmail&logoColor=white" alt="E-mail" /></a>
+<a href="https://github.com/jvoliveirafinancasdados/opendots-model-providers"><img src="./assets/project-providers.svg" width="49%" alt="Provedores de modelos locais, nuvem e endpoints compatíveis" /></a>
+<a href="https://github.com/jvoliveirafinancasdados/Email-Keyword-Analyzer"><img src="./assets/project-email.svg" width="49%" alt="Extração e ranking de palavras-chave" /></a>
 </p>
+
+<p align="center">
+<a href="https://github.com/jvoliveirafinancasdados/Sentimental_analyse"><img src="./assets/project-sentiment.svg" width="49%" alt="Análise de sentimento em Python" /></a>
+<a href="https://github.com/jvoliveirafinancasdados/campanha-oab-46"><img src="./assets/project-oab.svg" width="49%" alt="Site Campanha OAB 46" /></a>
+</p>
+
+<p align="center">
+<a href="https://github.com/jvoliveirafinancasdados/ai-job-search"><img src="./assets/project-job.svg" width="49%" alt="Fork de framework de candidatura com Claude Code" /></a>
+</p>
+
+
+
+<p align="center"><img src="./assets/editorial-tools.svg" width="900" alt="SQL, Python, pandas, BigQuery, dbt, Airflow, Power BI, DAX, Looker, Streamlit, Excel, Apps Script, Power Automate, Dataverse e Copilot" /></p>
+
+<p align="center"><img src="./assets/editorial-learning.svg" width="900" alt="MBA em Business Intelligence, Direito e Relações Internacionais; certificações DataCamp, Anthropic, Kaggle, 365 Data Science, Microsoft e LinkedIn" /></p>
+
+<p align="center"><img src="./assets/orbital-footer.svg" width="900" alt="Dados com contexto. Decisões com propósito." /></p>
+
+<p align="center"><a href="https://jvoliveirafinancasdados.github.io">Portfólio</a> · <a href="https://www.linkedin.com/in/joaovictoroliveiraba/">LinkedIn</a> · <a href="mailto:jvictoroliveiradr@gmail.com">E-mail</a> · Rio de Janeiro, Brasil · (21) 98168-5660</p>
+
+<details><summary>Versão textual acessível · experiência, projetos e certificações</summary>
 
 ---
 
@@ -17,13 +51,13 @@
 
 Minha formação em Direito e Relações Internacionais influencia como trabalho com dados: entender regras, investigar divergências e interpretar indicadores antes de recomendar decisões. Atuo em consultoria e operações LATAM, da modelagem dimensional e pipelines ELT aos dashboards executivos e à documentação auditável.
 
-<p align="center"><img src="./assets/orbital-impact.svg" width="900" alt="3+ anos de experiência, cerca de 600 unidades LATAM, cinco bases bancárias conciliadas; registros sem observação de cerca de 90% para menos de 30%" /></p>
+
 
 Na dss⁺, redesenhei um indicador de incidentes críticos: registros sem observação passaram de aproximadamente 90% para menos de 30%.
 
 > As métricas do [portfólio](https://jvoliveirafinancasdados.github.io) são resultados que reporto a partir da minha experiência, sem auditoria independente.
 
-<p align="center"><img src="./assets/orbital-stack.svg" width="900" alt="Arquitetura analítica: ingestão, modelagem, análise e decisão" /></p>
+
 
 ## Frentes de atuação
 
@@ -35,7 +69,7 @@ Na dss⁺, redesenhei um indicador de incidentes críticos: registros sem observ
 | **Privacidade e LGPD** | Mapeamento de dados pessoais, gestão de risco de privacidade e conformidade com a LGPD |
 | **Automação** | Google Apps Script em produção, Power Automate, Dataverse e Microsoft Copilot para automatizar rotinas e alertas |
 
-<p align="center"><img src="./assets/orbital-trajectory.svg" width="900" alt="Deloitte 2023–2025; dss+ 2025–2026" /></p>
+
 
 ## Experiência profissional
 
@@ -45,7 +79,7 @@ Integração de dados, produtos analíticos e indicadores operacionais para cerc
 **Deloitte — Assistente (2023–2025)**
 Conciliação de cinco bases bancárias, padronização de identificadores de contratos e datas de referência com SQL, integrando informações de inadimplência, provisão e risco. Dados regulatórios, documentação auditável e comunicação com stakeholders em projetos de dados e compliance.
 
-<p align="center"><img src="./assets/orbital-lab.svg" width="900" alt="Laboratório de BI, agentes de IA, NLP e automação" /></p>
+
 
 ## Projetos selecionados
 
@@ -84,7 +118,7 @@ Estudo contínuo: ANSI SQL, Python/pandas e ETL.
 - **MBA em Business Intelligence**
 - **Direito e Relações Internacionais**
 
-<p align="center"><img src="./assets/orbital-footer.svg" width="900" alt="Dados com contexto. Decisões com propósito." /></p>
+
 
 ## Conexões
 
@@ -96,3 +130,5 @@ Estudo contínuo: ANSI SQL, Python/pandas e ETL.
 ---
 
 O [OpenMausBot](https://github.com/milind-soni/OpenMausBot), plataforma usada no time de agentes para busca de emprego, é criação de [Milind Soni](https://github.com/milind-soni).
+
+</details>
