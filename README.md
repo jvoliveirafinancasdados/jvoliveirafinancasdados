@@ -1,45 +1,59 @@
-<p align="center"><img src="./assets/orbital-editorial-header.svg" width="900" alt="João Victor Oliveira — Curiosity meets precision" /></p>
+<p align="center"><img src="./assets/orbital-editorial-header.svg?v=3" width="900" alt="João Victor Oliveira — Curiosity meets precision" /></p>
 
 <p align="center"><a href="https://jvoliveirafinancasdados.github.io"><img src="https://img.shields.io/badge/PORTFÓLIO-123C32?style=for-the-badge&amp;logo=github&amp;logoColor=F0CA76" alt="Portfólio" /></a> <a href="https://www.linkedin.com/in/joaovictoroliveiraba/"><img src="https://img.shields.io/badge/LINKEDIN-123C32?style=for-the-badge&amp;logoColor=F0CA76" alt="LinkedIn" /></a> <a href="mailto:jvictoroliveiradr@gmail.com"><img src="https://img.shields.io/badge/EMAIL-123C32?style=for-the-badge&amp;logo=gmail&amp;logoColor=F0CA76" alt="E-mail" /></a></p>
 
-<p align="center"><img src="./assets/editorial-intro.svg" width="900" alt="Analista de Dados e Negócios e Analytics Engineer. Direito e Relações Internacionais, consultoria, operações LATAM, modelagem ELT e BI." /></p>
+<p align="center"><img src="./assets/editorial-intro.svg?v=3" width="900" alt="Analista de Dados e Negócios e Analytics Engineer. Direito e Relações Internacionais, consultoria, operações LATAM, modelagem ELT e BI." /></p>
 
-<p align="center"><img src="./assets/orbital-impact.svg" width="900" alt="3+ anos em dados, cerca de 600 unidades LATAM, cinco bases bancárias conciliadas; registros sem observação de cerca de 90% para menos de 30%" /></p>
+<p align="center"><em>Minha trajetória não começou com um dashboard. Começou com a necessidade de entender regras, contextos e decisões. Hoje, faço isso também com dados.</em></p>
 
-<p align="center"><img src="./assets/editorial-expertise.svg" width="900" alt="Analytics Engineering, Business Intelligence, People Analytics, privacidade e LGPD, automação e qualidade de dados." /></p>
+<p align="center"><img src="./assets/orbital-impact.svg?v=3" width="900" alt="3+ anos em dados, cerca de 600 unidades LATAM, cinco bases bancárias conciliadas; registros sem observação de cerca de 90% para menos de 30%" /></p>
 
-<p align="center"><img src="./assets/orbital-stack.svg" width="900" alt="Fluxo analítico: ingestão, modelagem, análise e decisão" /></p>
+<p align="center"><em>Quando um indicador não explica a realidade, volto à origem. Foi assim que redesenhei registros de incidentes e investiguei divergências entre bases bancárias.</em></p>
 
-<p align="center"><img src="./assets/editorial-career.svg" width="900" alt="dss+ Analista de Dados e Negócios 2025–2026; Deloitte Assistente 2023–2025, conciliação de cinco bases bancárias e dados regulatórios." /></p>
+<p align="center"><img src="./assets/editorial-expertise.svg?v=3" width="900" alt="Analytics Engineering, Business Intelligence, People Analytics, privacidade e LGPD, automação e qualidade de dados." /></p>
 
-<p align="center"><img src="./assets/orbital-lab.svg" width="900" alt="Laboratório de projetos: BI, agentes de IA, NLP e automação" /></p>
+<p align="center"><em>Para transformar essa investigação em algo útil, combino engenharia, análise e conhecimento de negócio.</em></p>
+
+<p align="center"><img src="./assets/orbital-stack.svg?v=3" width="900" alt="Fluxo analítico: ingestão, modelagem, análise e decisão" /></p>
+
+<p align="center"><em>Esse método ganhou forma em dois contextos profissionais diferentes: dados regulatórios e operações na América Latina.</em></p>
+
+<p align="center"><img src="./assets/editorial-career.svg?v=3" width="900" alt="dss+ Analista de Dados e Negócios 2025–2026; Deloitte Assistente 2023–2025, conciliação de cinco bases bancárias e dados regulatórios." /></p>
+
+<p align="center"><em>A experiência profissional também alimenta minha curiosidade fora do trabalho. No laboratório abaixo, testo ideias que conectam BI, IA e automação.</em></p>
+
+<p align="center"><img src="./assets/orbital-lab.svg?v=3" width="900" alt="Laboratório de projetos: BI, agentes de IA, NLP e automação" /></p>
 
 <p align="center">
-<a href="https://github.com/jvoliveirafinancasdados/powerbi-activity-dashboard"><img src="./assets/project-bi.svg" width="49%" alt="Dashboard comercial Power BI: star schema, DAX e governança" /></a>
-<a href="https://github.com/jvoliveirafinancasdados/Openmaus---vagas"><img src="./assets/project-agents.svg" width="49%" alt="Oito agentes de IA para busca de emprego sobre OpenMausBot" /></a>
+<a href="https://github.com/jvoliveirafinancasdados/powerbi-activity-dashboard"><img src="./assets/project-bi.svg?v=3" width="49%" alt="Dashboard comercial Power BI: star schema, DAX e governança" /></a>
+<a href="https://github.com/jvoliveirafinancasdados/Openmaus---vagas"><img src="./assets/project-agents.svg?v=3" width="49%" alt="Oito agentes de IA para busca de emprego sobre OpenMausBot" /></a>
 </p>
 
 <p align="center">
-<a href="https://github.com/jvoliveirafinancasdados/opendots-model-providers"><img src="./assets/project-providers.svg" width="49%" alt="Provedores de modelos locais, nuvem e endpoints compatíveis" /></a>
-<a href="https://github.com/jvoliveirafinancasdados/Email-Keyword-Analyzer"><img src="./assets/project-email.svg" width="49%" alt="Extração e ranking de palavras-chave" /></a>
+<a href="https://github.com/jvoliveirafinancasdados/opendots-model-providers"><img src="./assets/project-providers.svg?v=3" width="49%" alt="Provedores de modelos locais, nuvem e endpoints compatíveis" /></a>
+<a href="https://github.com/jvoliveirafinancasdados/Email-Keyword-Analyzer"><img src="./assets/project-email.svg?v=3" width="49%" alt="Extração e ranking de palavras-chave" /></a>
 </p>
 
 <p align="center">
-<a href="https://github.com/jvoliveirafinancasdados/Sentimental_analyse"><img src="./assets/project-sentiment.svg" width="49%" alt="Análise de sentimento em Python" /></a>
-<a href="https://github.com/jvoliveirafinancasdados/campanha-oab-46"><img src="./assets/project-oab.svg" width="49%" alt="Site Campanha OAB 46" /></a>
+<a href="https://github.com/jvoliveirafinancasdados/Sentimental_analyse"><img src="./assets/project-sentiment.svg?v=3" width="49%" alt="Análise de sentimento em Python" /></a>
+<a href="https://github.com/jvoliveirafinancasdados/campanha-oab-46"><img src="./assets/project-oab.svg?v=3" width="49%" alt="Site Campanha OAB 46" /></a>
 </p>
 
 <p align="center">
-<a href="https://github.com/jvoliveirafinancasdados/ai-job-search"><img src="./assets/project-job.svg" width="49%" alt="Fork de framework de candidatura com Claude Code" /></a>
+<a href="https://github.com/jvoliveirafinancasdados/ai-job-search"><img src="./assets/project-job.svg?v=3" width="49%" alt="Fork de framework de candidatura com Claude Code" /></a>
 </p>
 
 
 
-<p align="center"><img src="./assets/editorial-tools.svg" width="900" alt="SQL, Python, pandas, BigQuery, dbt, Airflow, Power BI, DAX, Looker, Streamlit, Excel, Apps Script, Power Automate, Dataverse e Copilot" /></p>
+<p align="center"><img src="./assets/editorial-tools.svg?v=3" width="900" alt="SQL, Python, pandas, BigQuery, dbt, Airflow, Power BI, DAX, Looker, Streamlit, Excel, Apps Script, Power Automate, Dataverse e Copilot" /></p>
 
-<p align="center"><img src="./assets/editorial-learning.svg" width="900" alt="MBA em Business Intelligence, Direito e Relações Internacionais; certificações DataCamp, Anthropic, Kaggle, 365 Data Science, Microsoft e LinkedIn" /></p>
+<p align="center"><em>As ferramentas mudam. A capacidade de aprender, investigar e conectar disciplinas permanece.</em></p>
 
-<p align="center"><img src="./assets/orbital-footer.svg" width="900" alt="Dados com contexto. Decisões com propósito." /></p>
+<p align="center"><img src="./assets/editorial-learning.svg?v=3" width="900" alt="MBA em Business Intelligence, Direito e Relações Internacionais; certificações DataCamp, Anthropic, Kaggle, 365 Data Science, Microsoft e LinkedIn" /></p>
+
+<p align="center"><em>O próximo capítulo é aplicar esse repertório a novos problemas de negócio.</em></p>
+
+<p align="center"><img src="./assets/orbital-footer.svg?v=3" width="900" alt="Dados com contexto. Decisões com propósito." /></p>
 
 <p align="center"><a href="https://jvoliveirafinancasdados.github.io">Portfólio</a> · <a href="https://www.linkedin.com/in/joaovictoroliveiraba/">LinkedIn</a> · <a href="mailto:jvictoroliveiradr@gmail.com">E-mail</a> · Rio de Janeiro, Brasil · (21) 98168-5660</p>
 
